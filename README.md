@@ -23,7 +23,7 @@ The skeleton is in place (step 0 of [roadmap.md](roadmap.md)): one screen that s
 | `docs/branding.md` | The visual identity and every design decision, with the tokens. |
 | `design-journal.md` | The design experiences of past projects: a source of ideas, not rules. |
 | `.claude/agents/` | The `code-reviewer` and `dependency-reviewer` subagents, which write their notes, in French, to `outputs/`. |
-| `.claude/skills/` | The `excalidraw-wireframes` and `html-mockups` skills. |
+| `~/.claude/skills/` (not in the repository) | The shared skills used here (`excalidraw-wireframes`, `html-mockups`), from [sylent-dev/claude-skills](https://github.com/sylent-dev/claude-skills), installed once per computer (see its README). |
 | `.claude/settings.json` | The claude.ai connectors turned off and the unused skills hidden from the model, to save tokens. |
 | `inputs/`, `outputs/` | Untracked working folders: temporary references given to Claude Code, and temporary files it produces (see `CLAUDE.md`). |
 
