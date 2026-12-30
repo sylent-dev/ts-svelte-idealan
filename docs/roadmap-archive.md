@@ -2,6 +2,16 @@
 
 The detail of the steps of [roadmap.md](../roadmap.md) whose pull request is merged, the most recent first. `roadmap.md` keeps one line per step done.
 
+## 9c. Renaming oneself
+
+Merged on 2026-11-02 in [#21](https://github.com/aunimhsn/ts-svelte-idealan/pull/21). Tools: build.
+
+- « Réglages » in the menu of every friend: their nickname, with the renames left as three diamonds.
+- `POST /api/rename-self` counts each rename and refuses a fourth; `POST /api/give-back-renames`, admin only, gives the 3 back.
+- The journal of the last 100 renames in `players`, read without a migration, shown in the admin's settings with « Redonner les 3 ».
+- The red padlock of a locked nickname and « Supprimer » in red; on a phone, the nickname on its own row on a line with « Redonner les 3 ».
+- The review applied, except its point 6 (the alignment of the lines on a PC), sent to the backlog.
+
 ## 9b. The polish of the bag
 
 Merged on 2026-11-02 in [#20](https://github.com/aunimhsn/ts-svelte-idealan/pull/20). Tools: build.
