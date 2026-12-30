@@ -1,5 +1,7 @@
 # Backlog
 
+**The project stopped on 2026-12-30**: nothing below is planned. The list is kept for whoever takes the idea up again.
+
 What is noted and not being done: an evolving list, read when the next work is chosen (process.md, The backlog), not at every session. When the owner picks an item, it leaves this file and becomes a step of [roadmap.md](roadmap.md).
 
 <!--
@@ -38,7 +40,6 @@ One entry per item, in the section of its kind: what it is in one sentence, what
 
 <!-- Works of several cycles, or that change the structure. -->
 
-- The template `ts-svelte-dynamic-website-template`, made from this project at the retrospective of the first cycle: what held for idealan and applies to every dynamic site in Svelte on Netlify (the conventions, the process, the checks, the skeleton), without what is specific to the LAN. Named after its language and framework (see the naming of the repositories in `CLAUDE.md`). Noted on 2026-11-01.
 - An idea of a version 2, raised by the owner on 2026-11-03 and not decided: to discuss again around 2026-12-03, once the owner has seen how the LAN went with the application. Three parts, in this order if it is chosen:
   1. The move to a VPS with Coolify (the entry below), with the same features, so that a breakage comes from the hosting alone; SvelteKit (its server routes in place of the functions) and SQLite (one file, easy to back up) proposed on 2026-11-03.
   2. Rooms: the owner, admin of the whole site, creates a room when friends plan a LAN, and makes a friend the moderator of that room; one bag per room. Replaces the « several bags » noted on 2026-11-01.

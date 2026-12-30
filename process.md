@@ -1,6 +1,6 @@
 # Process
 
-How a web application goes from an idea to a site online, then keeps growing, with Claude Code. It follows the process of [ts-astro-static-website-template](https://github.com/aunimhsn/ts-astro-static-website-template/blob/main/process.md) and [rust-cli-template](https://github.com/aunimhsn/rust-cli-template/blob/main/process.md), adapted to a dynamic application on Netlify: the release becomes the launch on Netlify, and the friends are the users. At the retrospective of the first cycle, this project becomes the template `ts-svelte-dynamic-website-template` (see `backlog.md`).
+How a web application goes from an idea to a site online, then keeps growing, with Claude Code. It follows the process of [ts-astro-static-website-template](https://github.com/aunimhsn/ts-astro-static-website-template/blob/main/process.md) and [rust-cli-template](https://github.com/aunimhsn/rust-cli-template/blob/main/process.md), adapted to a dynamic application on Netlify: the release becomes the launch on Netlify, and the friends are the users.
 
 The process is not a straight line. Its phases are **tools**, picked for each change according to what it needs: a text goes straight to the build, a new screen goes through its wireframe and mock-up first. What is not being done lives in a **backlog**; what is chosen goes to the **roadmap**, one pull request per step. Each tool ends with something the owner validates, from the cheapest to the most expensive: changing a sentence in the specifications costs less than changing a wireframe, which costs less than changing code.
 
@@ -142,7 +142,7 @@ Goal: choose the style with real content, every screen and every state, before b
 The `html-mockups` skill carries out this phase, from a starting page with the style and decision tabs, a server without cache and a headless screenshot script.
 
 1. HTML pages in `docs/mockups/`, built from the approved wireframes, with the real content. Once the application has several screens, one page per screen, with the shared styles and scripts in `docs/mockups/shared/`, shown in a viewer (phone and desktop frames side by side).
-2. **Several styles, 3 or 4**, each with its own fonts, colors and density, switched with **tabs at the top of the page**, from sober to spectacular. The address keeps the chosen style (e.g. `?theme=slate`) to share it. Each style only sets tokens (CSS variables); the components use them all, so that a style is cheap to add or tweak.
+2. **Several styles, 3 or 4**, each with its own fonts, colors and density, switched with **tabs at the top of the page**, from sober to spectacular; one of them always goes clearly beyond the references of the owner. The address keeps the chosen style (e.g. `?theme=slate`) to share it. Each style only sets tokens (CSS variables); the components use them all, so that a style is cheap to add or tweak.
    - **Start from a scale of tokens** (spacing in steps of 4 px, one size per typographic role, a few breakpoints), even rough: raw values multiply during the iterations, and rounding them at the end shifts lines of text.
    - The styles explore **new directions** for this application and its users. [design-journal.md](design-journal.md) records the past experiences: it may inspire one of the styles, never all of them, and nothing in it is a default.
 3. The owner picks a style, or mixes two; iterate on it alone, one change at a time (e.g. the main color, then the logo, then the font).
@@ -203,11 +203,11 @@ At the end of each cycle (the first one ends with the LAN itself), or after any 
 1. What took longer than expected? What had to be redone? What did the owner like most?
 2. Sort the backlog: the leftovers and the ideas of the cycle go in, what is done or no longer wanted goes out.
 3. Read Claude Code's memory of the project: a rule or a preference that holds for the whole project moves to `CLAUDE.md` or this file, where the next sessions and the templates find it.
-4. Update this file, and the template (`CLAUDE.md`, `process.md`, the skills, the skeleton) when the lesson applies to every project: at the end of the first cycle, the template `ts-svelte-dynamic-website-template` is made from this project.
+4. Update this file, and the template (`CLAUDE.md`, `process.md`, the skills, the skeleton) when the lesson applies to every project.
 
 ## Lessons learned
 
-The lessons of the previous projects:
+The lessons of the previous projects, then of this one:
 
 | Project | Lesson |
 |---|---|
@@ -233,3 +233,5 @@ The lessons of the previous projects:
 | sylent.art | Two mock-up servers of two projects on the same port broke the owner's page: one port per project, a server without cache. |
 | sylent.art | The classification of the offers ran as a mini-cycle of its own (specifications, then wireframe and mock-up, then build): the unit of the process is the change, not the project. |
 | sylent.art | Ideas kept only in Claude Code's memory are easily lost between sessions, and some wait on other people: a `backlog.md` holds them, and the roadmap only what is chosen. |
+| ts-svelte-idealan | A fourth, bolder style beside three safe ones (D · Néon) was the one chosen: always include a style that goes clearly beyond the references of the owner. |
+| ts-svelte-idealan | On the free plan of Netlify, the production deploys use most of the credits (15 of the 300 a month for each merge) while previews are free: keep small fixes in an open pull request and merge them together. |

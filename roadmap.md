@@ -1,5 +1,7 @@
 # Roadmap
 
+**The project stopped on 2026-12-30**, by decision of the owner: the site is offline and the repository archived. No step is left.
+
 The steps chosen for the application described in [specs.md](specs.md), following [process.md](process.md). Each step is delivered in its own pull request, which checks its box. What is noted and not chosen yet lives in [backlog.md](backlog.md).
 
 ## Size of the project
@@ -33,12 +35,7 @@ The usual steps of the first cycle of a small application; adapt them at the set
 - [x] **6. The bag** ([#11](https://github.com/aunimhsn/ts-svelte-idealan/pull/11), [#12](https://github.com/aunimhsn/ts-svelte-idealan/pull/12), [#13](https://github.com/aunimhsn/ts-svelte-idealan/pull/13), [#14](https://github.com/aunimhsn/ts-svelte-idealan/pull/14)).
 - [x] **7. Moderation** ([#15](https://github.com/aunimhsn/ts-svelte-idealan/pull/15), [#16](https://github.com/aunimhsn/ts-svelte-idealan/pull/16)).
 - [x] **8. Launch** ([#17](https://github.com/aunimhsn/ts-svelte-idealan/pull/17)).
-- [x] **9. Polish**, the feedback of the owner and the friends after the launch, in three sub-steps agreed with the owner on 2026-11-02 (one production deploy for each of 9b and 9c, previews free):
-  - [x] **9a. Mock-up and specifications** ([#19](https://github.com/aunimhsn/ts-svelte-idealan/pull/19)).
-  - [x] **9b. The polish of the bag** ([#20](https://github.com/aunimhsn/ts-svelte-idealan/pull/20)).
-  - [x] **9c. Renaming oneself** (build): the friend's « Réglages » in their menu, the function, the count of renames and their log in the bag, the log in the admin's settings with « Redonner les 3 », the red padlock and « Supprimer » in red.
+- [x] **9. Polish** ([#19](https://github.com/aunimhsn/ts-svelte-idealan/pull/19), [#20](https://github.com/aunimhsn/ts-svelte-idealan/pull/20), [#21](https://github.com/aunimhsn/ts-svelte-idealan/pull/21)).
 - [x] **Fix: the Steam notice of the footer on two lines on a phone** ([#22](https://github.com/aunimhsn/ts-svelte-idealan/pull/22)).
 - [x] **Small feedback: no more downvote, the cross of « Retirer » in red** ([#23](https://github.com/aunimhsn/ts-svelte-idealan/pull/23)).
-- [ ] **10. Retrospective**: after the LAN, the friends' feedback in the backlog, the lessons in `process.md`, the memory moved to the files, and the template `ts-svelte-dynamic-website-template` made from this project.
-
-The steps may be split into sub-steps when a pull request grows too large. When no step is left, Claude Code proposes the next items of the backlog to the owner.
+- [x] **10. Closing**, in place of the retrospective: the lessons kept in the memory of Claude Code moved to `process.md`, the site taken offline, the repository archived. The template `ts-svelte-dynamic-website-template` is given up.

@@ -1,14 +1,16 @@
 # ts-svelte-idealan
 
+> **Project stopped on 2026-12-30.** The site is no longer online and its data is deleted; the repository is archived, read-only, and kept as a reference.
+
 Idealan (« idée » + « LAN ») is a small web application for a LAN party between friends: before the event, each friend pastes the link of a Steam game they would like to play into a shared bag; on the day, the group opens the page and picks what to play.
 
-Built with Svelte 5 and Vite in TypeScript, Netlify Functions and Netlify Blobs, hosted on Netlify. The project follows the conventions and the process of [ts-astro-static-website-template](https://github.com/aunimhsn/ts-astro-static-website-template) and [rust-cli-template](https://github.com/aunimhsn/rust-cli-template); at the end of its first cycle, it becomes the template `ts-svelte-dynamic-website-template`.
+Built with Svelte 5 and Vite in TypeScript, Netlify Functions and Netlify Blobs, hosted on Netlify. The project follows the conventions and the process of [ts-astro-static-website-template](https://github.com/aunimhsn/ts-astro-static-website-template) and [rust-cli-template](https://github.com/aunimhsn/rust-cli-template).
 
 ![The process: the backlog feeds the roadmap; each change goes through the tools it needs to a pull request; a cycle ends with the launch and the retrospective.](docs/process.svg)
 
 ## Status
 
-The skeleton is in place (step 0 of [roadmap.md](roadmap.md)): one screen that shows whether the server part answers. The next steps are in the roadmap.
+Stopped. Version 1 was built and launched in November 2026: the bag, the votes, the filters, the moderation and the renames ([roadmap.md](roadmap.md)). Nothing more is planned; the ideas left are in [backlog.md](backlog.md).
 
 ## What it contains
 
@@ -57,7 +59,7 @@ Every command is listed in [docs/technical-choices.md](docs/technical-choices.md
 
 ## Deployment
 
-Netlify deploys every merge into `main`, and every pull request gets a deploy preview. The application lives at its `netlify.app` address; the access code is an environment variable of the Netlify site.
+The application is no longer deployed: its Netlify site was deleted when the project stopped. To put it online again, link the repository to a new Netlify site and set the variables of `.env.example` in its environment. The bag starts empty.
 
 ## License
 
